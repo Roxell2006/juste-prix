@@ -8,7 +8,7 @@ def demander_nombre(min=1, max=10):
     nombre = 0
     while nombre == 0:
         try:
-            nombre = int(input(f"Quel est le nombre magique (entre {min} et {max}) ? "))
+            nombre = int(input(f"Quel est le juste prix (entre {min} et {max}) ? "))
             if nombre < min or nombre > max:
                 print(f"Veuillez entrer un nombre entre {min} et {max} s.v.p.")
                 nombre = 0
